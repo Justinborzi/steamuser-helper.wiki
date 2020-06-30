@@ -1,1 +1,1 @@
-#### Introduction
+#### [Introduction](https://github.com/Justinborzi/steamuser-helper/wiki#introduction)
